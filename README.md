@@ -154,25 +154,25 @@ The app loads environment variables from a local `.env` file (see `.env.example`
 <table>
   <tr>
     <td align="center">
-      <img src="screenshots/Chat.png" width="200"/><br/>
+      <img src="screenshots/Chat.png" width="200" height="430"/><br/>
       Chat
     </td>
     <td align="center">
-      <img src="screenshots/food.png" width="200"/><br/>
+      <img src="screenshots/food.png" width="200" height="430"/><br/>
       Food
     </td>
     <td align="center">
-      <img src="screenshots/Home.png" width="200"/><br/>
+      <img src="screenshots/Home.png" width="200" height="430"/><br/>
       Home
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="screenshots/KG.png" width="200"/><br/>
+      <img src="screenshots/KG.png" width="200" height="430"/><br/>
       KG
     </td>
     <td align="center">
-      <img src="screenshots/Splash.png" width="200"/><br/>
+      <img src="screenshots/Splash.png" width="200" height="430"/><br/>
       Splash
     </td>
   </tr>
